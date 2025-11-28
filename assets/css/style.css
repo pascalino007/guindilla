@@ -46,7 +46,7 @@
     --tg-heading-font-family: 'Oswald', sans-serif;
     --tg-primary-color: #FAA432;
     --tg-secondary-color: #0D9B4D;
-    --tg-body-font-color: #777777;
+    --tg-body-font-color: #dc3545;
     --tg-heading-font-color: #222222;
     --tg-paragraph-color: #777777;
     --tg-body-font-size: 16px;
@@ -63,7 +63,7 @@
     --tg-red: #dc3545;
     --tg-orange: #fd7e14;
     --tg-yellow: #FAA432;
-    --tg-green: #198754;
+    --tg-green: #dc3545;
     --tg-teal: #20c997;
     --tg-cyan: #0dcaf0;
     --tg-white: #fff;
@@ -79,6 +79,7 @@ body {
     line-height: var(--tg-body-line-height);
     color: var(--tg-body-font-color);
 	font-style: normal;
+	background-color: #000;
 }
 img,
 .img {
